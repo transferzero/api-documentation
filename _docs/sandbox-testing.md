@@ -144,7 +144,7 @@ Kindly reference the table below when testing our simulated payout feature, show
 ### MZN::Mobile
 
 <div class="alert alert-info" markdown="1">
-  **Note:** Prefixes 84/85 infer M-Pesa (`mpesa`), 86/87 e-Mola (`emola`), and 82/83 M-Kesh (`mkesh`). An explicit provider must match a recognized prefix. For other prefixes provide one of the supported providers; no default is assigned. See the [MZN::Mobile payouts documentation]({{ "/docs/individual-payments/" | prepend: site.baseurl }}#mznmobile).
+  **Note:** Prefixes 84/85 infer M-Pesa (`mpesa`), 86/87 e-Mola (`emola`), and 82/83 M-Kesh (`mkesh`) only when no provider is sent. A supported explicit provider overrides the original prefix for ported numbers. Other prefixes require an explicit supported provider; no default is assigned. See the [MZN::Mobile payouts documentation]({{ "/docs/individual-payments/" | prepend: site.baseurl }}#mznmobile).
 </div>
 
 | Phone number ending with | Example Phone Number | Category (Transaction status) | Code | Description |
