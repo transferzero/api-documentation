@@ -7,8 +7,7 @@ For Mozambican mobile payments please use:
 "details": {
   "first_name": "First",
   "last_name": "Last",
-  "phone_number": "+258123456789", // E.164 international format
-  "mobile_provider": "mpesa",
+  "phone_number": "+258841234567", // 84 prefix infers M-Pesa
   "transfer_reason": "personal_account"
 }
 ```
@@ -16,7 +15,17 @@ For Mozambican mobile payments please use:
 
 {% include language-tabbar.html prefix="mzn-mobile-details" raw=data-raw %}
 
-The valid `mobile_provider` values for Mozambique are:
+Provide a valid nine-digit Mozambican local `phone_number`, with or without the `+258` or `258` country code. For the prefixes below, you can omit `mobile_provider`, pass `null`, or leave it blank. AZA infers the wallet from the first two digits of the local number.
+
+| Local prefix | Wallet | `mobile_provider` |
+| --- | --- | --- |
+| `84`, `85` | M-Pesa | `mpesa` |
+| `86`, `87` | e-Mola | `emola` |
+| `82`, `83` | M-Kesh | `mkesh` |
+
+If supplied, `mobile_provider` must match the wallet for a recognized prefix. For other prefixes, you must specify a supported provider; no default is assigned. The phone number must still be valid for Mozambique.
+
+The supported `mobile_provider` values are:
 
 {% capture data-raw %}
 ```
