@@ -23,7 +23,7 @@ Provide a valid nine-digit Mozambican local `phone_number`, with or without the 
 | `86`, `87` | e-Mola | `emola` |
 | `82`, `83` | M-Kesh | `mkesh` |
 
-If supplied, `mobile_provider` must match the wallet for a recognized prefix. For other prefixes, you must specify a supported provider; no default is assigned. The phone number must still be valid for Mozambique.
+If supplied, a supported `mobile_provider` takes precedence over the original number prefix to support ported numbers. When omitted, AZA infers the provider from recognized prefixes. Other prefixes require an explicit supported provider; no default is assigned. The phone number must still be valid for Mozambique.
 
 The supported `mobile_provider` values are:
 
